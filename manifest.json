@@ -1,0 +1,21 @@
+{
+  "name": "रतलाम से श्री सेमलियाजी तीर्थ छ:री पालित संघ",
+  "short_name": "छ:री पालित संघ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fdf8eb",
+  "theme_color": "#0e1f4d",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
